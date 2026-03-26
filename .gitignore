@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+rl_env/
+venv/
+env/
+
+# Training outputs
+artifacts/
+*.csv
+*.pt
+
+# OS junk
+.DS_Store
+Thumbs.db
